@@ -12,7 +12,11 @@ Each message must have at least one context but can have more than one. When spe
 
 ##### Parameters
 
-`CONTEXT=` [Required] 'ddr' or 'repository' or 'dd
+`CONTEXT=` [Required] The context(s) for which the alert message is being created.
+
+`MESSAGE=` [Required] The text of the alert message.  Simple formatting can be added by embedded HTML tags.
+
+`ACTIVE=` Whether the alert message is active or not.  Default value is `false`.  Anything other than `true` is equivalent to `false`.
 
 ### List alert messages
 
