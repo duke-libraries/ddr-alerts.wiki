@@ -32,10 +32,22 @@ Each message must have at least one context but can have more than one. When spe
 
 `rake ddr_alerts:activate`
 
+##### Parameters
+
+`MESSAGE_ID=` [Required] The (database) ID of the alert message to be activated.  Must be an integer.  Message ID's are displayed as the first data element (minus the enclosing brackets) of each alert message in the output `ddr_alerts:list`.
+
 ### De-activate an alert message
 
 `rake ddr_alerts:deactivate`
 
+##### Parameters
+
+`MESSAGE_ID=` [Required] The (database) ID of the alert message to be de-activated.  Must be an integer.  Message ID's are displayed as the first data element (minus the enclosing brackets) of each alert message in the output `ddr_alerts:list`.
+
 ### Delete an alert message
 
 `rake ddr_alerts:delete`
+
+##### Parameters
+
+`MESSAGE_ID=` [Required] The (database) ID of the alert message to be deleted.  Must be an integer.  Message ID's are displayed as the first data element (minus the enclosing brackets) of each alert message in the output `ddr_alerts:list`.
