@@ -16,11 +16,17 @@ Each message must have at least one context but can have more than one. When spe
 
 `MESSAGE=` [Required] The text of the alert message.  Simple formatting can be added by embedded HTML tags.
 
-`ACTIVE=` Whether the alert message is active or not.  Default value is `false`.  Anything other than `true` is equivalent to `false`.
+`ACTIVE=` Whether the alert message is active or not.  Default value is `false`.  Any value other than `true` is equivalent to `false`.
 
 ### List alert messages
 
 `rake ddr_alerts:list`
+
+##### Parameters
+
+`CONTEXT=` The context(s) for which alert messages are to be listed.  If omitted, will list messages for all contexts.
+
+`ACTIVE=` Whether to list only active alert messages or not.  Default value is `false`; i.e., all alert messages will be listed.  Any value other than `true` is equivalent to `false`.
 
 ### Activate an alert message
 
