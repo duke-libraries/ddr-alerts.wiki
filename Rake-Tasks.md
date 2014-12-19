@@ -1,0 +1,1 @@
+`rake ddr_alerts:create`
