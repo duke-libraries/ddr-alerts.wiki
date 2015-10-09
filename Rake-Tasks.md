@@ -1,3 +1,7 @@
+### General notes
+
+Rake command must be executed in application directory.   /srv/hydra/dul-hydra for staff and /srv/hydra/ddr-public for public.  The command must be executed in both directories if the alert is intended to displayed in both applications.
+
 ### Create an alert message
 
 `rake ddr_alerts:create`
